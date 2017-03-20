@@ -13,6 +13,8 @@ Useful tools in developing Web based front-end applications
 * **strTo** - converts string to a given type
 * **parseXml** - converts string to Document
 
+***
+
 * **get** - execute GET request
 * **post** - execute POST request
 * **put** - execute PUT request
